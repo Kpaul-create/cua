@@ -32,9 +32,9 @@ BENCH_WEB = "ghcr.io/trycua/bench-web@sha256:3b7e1d9d4e34694175cf1b44ffefc09b557
 
 #: OSWorld-Verified: OSWorld Verified desktop tasks.
 #: Guide: /cua-bench/guides/adapter-benchmarks#osworld-verified. Lock: libs/images/bench/osworld/lock.json.
-#: Pinned to ghcr.io/trycua/bench-osworld:verified-20261225-189f6de.
+#: Pinned to ghcr.io/trycua/bench-osworld:verified-20261231-e05aaa9.
 #: Floating ghcr.io/trycua/bench-osworld:verified (promoted: yes).
-BENCH_OSWORLD = "ghcr.io/trycua/bench-osworld@sha256:e48bcdd4951fdc23b613c4678f4bc9c1d35c3bb6ceda73dd1bf2f6df40cf0cae"
+BENCH_OSWORLD = "ghcr.io/trycua/bench-osworld@sha256:7e08ca04afd8edea2e2ad0e618d674725da222fc30bcf280ac4bc058359eea36"
 
 
 def image(name: str) -> str:
