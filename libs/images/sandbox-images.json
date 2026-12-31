@@ -155,11 +155,11 @@
       "variant": "vm",
       "summary": "Windows VM with cua-spacesd and cua-driver.",
       "spacesd": true,
-      "digest": "sha256:38600ce6cbdf0159a1ed3624dba75c69bdb6e61af2ca190b03e8d91e983c8d5d",
+      "digest": "sha256:6f90b29884f8b1dd44b64b9c92b948980142873e7d7132bc25a0bf8d22bed422",
       "sizes": {
-        "digest": "sha256:38600ce6cbdf0159a1ed3624dba75c69bdb6e61af2ca190b03e8d91e983c8d5d",
+        "digest": "sha256:6f90b29884f8b1dd44b64b9c92b948980142873e7d7132bc25a0bf8d22bed422",
         "platforms": [
-          { "arch": "amd64", "manifest": "sha256:0c62d15cab95759545019933a804e00663b2fee9212c19390181c7acb2235c57", "download": 7191980451, "unpacked": 7259095040, "disk": 68719476736 }
+          { "arch": "amd64", "manifest": "sha256:a913cd11f2506bd75d0f64cbee080aa41a358158ae85a551d77495bd314ca82f", "download": 6987249030, "unpacked": 7053312000, "disk": 68719476736 }
         ]
       },
       "browsers": ["edge"],
@@ -180,11 +180,11 @@
       "variant": "vm",
       "summary": "The containerDisk the Windows VM boots. Resolved from windows:2022; not offered on its own.",
       "spacesd": true,
-      "digest": "sha256:fbb75d1775b7e50a92f3ed934086f0f2c69d3d161d9b60d1bac1ec4011497e4c",
+      "digest": "sha256:667ac57de72646411f8d3dac0b569d8652efa6d4196d288a8a42243f4ef0c5fe",
       "sizes": {
-        "digest": "sha256:fbb75d1775b7e50a92f3ed934086f0f2c69d3d161d9b60d1bac1ec4011497e4c",
+        "digest": "sha256:667ac57de72646411f8d3dac0b569d8652efa6d4196d288a8a42243f4ef0c5fe",
         "platforms": [
-          { "arch": "amd64", "manifest": "sha256:0c62d15cab95759545019933a804e00663b2fee9212c19390181c7acb2235c57", "download": 7191980451, "unpacked": 7259095040, "disk": 68719476736 }
+          { "arch": "amd64", "manifest": "sha256:a913cd11f2506bd75d0f64cbee080aa41a358158ae85a551d77495bd314ca82f", "download": 6987249030, "unpacked": 7053312000, "disk": 68719476736 }
         ]
       },
       "browsers": ["edge"],
@@ -368,11 +368,11 @@
       "variant": "vm",
       "summary": "Omarchy edge (Arch, Hyprland) VM with Omarchy's cua-driver and Hyprland input plugin, plus cua-spacesd.",
       "spacesd": true,
-      "digest": "sha256:e4cbace3181064ac86c6f2391bb5a1af8cdfe3aab44ed10bac60a1e0dac3e6fb",
+      "digest": "sha256:15cb4e4b2c8cf4bae246e6b00e2996d493c0c4495d3f48b336a37a854d1448f9",
       "sizes": {
-        "digest": "sha256:e4cbace3181064ac86c6f2391bb5a1af8cdfe3aab44ed10bac60a1e0dac3e6fb",
+        "digest": "sha256:15cb4e4b2c8cf4bae246e6b00e2996d493c0c4495d3f48b336a37a854d1448f9",
         "platforms": [
-          { "arch": "amd64", "manifest": "sha256:93b4e91ffd2949fa387096afab3490ca5eb2e994931767adf5b39e978de9b00e", "download": 1887181250, "unpacked": 1905459200, "disk": 21474836480 }
+          { "arch": "amd64", "manifest": "sha256:f69b5eae4410e7231978671464490d5d75c76e03f818adbe55a15f623c8115d6", "download": 2014885088, "unpacked": 2033451008, "disk": 21474836480 }
         ]
       },
       "browsers": ["chromium"],
@@ -391,11 +391,11 @@
       "variant": "vm",
       "summary": "The containerDisk the Omarchy VM boots. Resolved from omarchy:edge; not offered on its own.",
       "spacesd": true,
-      "digest": "sha256:cd3c0c9650945037632ec65c5be34c7ed41243b63a3b4e9bba49754910ab619f",
+      "digest": "sha256:f639ef24078fc025f645a059c491be8a9003600194bf8c44ce9811f0a8828c54",
       "sizes": {
-        "digest": "sha256:cd3c0c9650945037632ec65c5be34c7ed41243b63a3b4e9bba49754910ab619f",
+        "digest": "sha256:f639ef24078fc025f645a059c491be8a9003600194bf8c44ce9811f0a8828c54",
         "platforms": [
-          { "arch": "amd64", "manifest": "sha256:93b4e91ffd2949fa387096afab3490ca5eb2e994931767adf5b39e978de9b00e", "download": 1887181250, "unpacked": 1905459200, "disk": 21474836480 }
+          { "arch": "amd64", "manifest": "sha256:f69b5eae4410e7231978671464490d5d75c76e03f818adbe55a15f623c8115d6", "download": 2014885088, "unpacked": 2033451008, "disk": 21474836480 }
         ]
       },
       "browsers": ["chromium"],
